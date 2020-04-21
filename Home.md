@@ -2,10 +2,10 @@ Welcome to the language-platform wiki! This wiki is the main source of documenta
 
 ## Navigation
 
-1. [About LinguSphere](#About LinguSphere)
+1. [About LinguaSphere](#LinguaSphere)
 2. [Contribute](#Contribute)
 
-## About LinguSphere
+## LinguaSphere
 
 This repository is created for the final project of Hack Your Future Belgium using technologies such as MongoDB, Express, NodeJS, and ReactJS. It is our first attempt to build a full-stack web application. We aimed to create, explore and run a web app in a development environment, then deploying it to the production environment in accordance with the [Test-Driven-Development](https://www.freecodecamp.org/news/test-driven-development-what-it-is-and-what-it-is-not-41fa6bca02a2/) approach.
 
