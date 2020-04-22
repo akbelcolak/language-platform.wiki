@@ -5,7 +5,8 @@ Welcome to the language-platform wiki! This wiki is the main source of documenta
 1. [About LinguaSphere](#LinguaSphere)
 2. [Contribute](#Contribute)
 3. [Installation](#Installation)
-4. [How to Use](#How to Use)
+4. [How to Use](#HowtoUse)
+5. [Technologies](#Technologies)
 
 ## LinguaSphere
 
@@ -24,7 +25,7 @@ We have 6 contributors in this repository. Our rules are simple:
 
 If you like to contribute to add new features, reporting a bug, share new ideas; please let us know via 
 
-## Installation)
+## Installation
 
 To clone and run this application, you'll need Git and Node.js (which comes with npm) installed on your computer. From your command line:
 
@@ -87,7 +88,3 @@ To see the basic file structure with all the necessary files and code in it for 
 * matrial-ui
 * ES6
 
-## Features
-
-* 
-* 
