@@ -23,7 +23,7 @@ We have 6 contributors in this repository. Our rules are simple:
 3. Work on branches, not in master.
 4. When pulling requests, at least one of the contributors has to review the changes, and all the conflicts must be solved so that you can merge your branch to master.
 
-If you like to contribute to add new features, reporting a bug, share new ideas; please let us know via 
+If you like to contribute to add new features, reporting a bug, share new ideas; please let us know via email string@domain.com
 
 ## Installation
 
