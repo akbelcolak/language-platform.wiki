@@ -12,7 +12,7 @@ Welcome to the language-platform wiki! This wiki is the main source of documenta
 
 This repository is created for the final project of Hack Your Future Belgium using technologies such as MongoDB, Express, NodeJS, and ReactJS. It is our first attempt to build a full-stack web application. We aimed to create, explore and run a web app in a development environment, then deploying it to the production environment by applying the [Test-Driven-Development](https://www.freecodecamp.org/news/test-driven-development-what-it-is-and-what-it-is-not-41fa6bca02a2/) approach. 
 
-LinguaSphere shows you available volunteer jobs or internships according to your language, location, and field preferences. In this short time, we could add a few features to app such login - logout, create a profile page and edit it, email recognition when you signed up, etc. We will add more features as we learn more. 
+LinguaSphere shows you available volunteer jobs or internships according to your language, location, and field preferences. In this short time, we could add a few features to app like login - logout, create a profile page and edit it, email recognition when you signed up, etc. We will add more features as we learn more. 
 
 ## Contribute
 
