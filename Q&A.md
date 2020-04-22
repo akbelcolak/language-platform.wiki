@@ -2,4 +2,4 @@
 
 * **How can I see your web-app?**
 
-*By clicking the star next to LinguaSphere on ReadMe*
+*By clicking the LinguaSphere logo on readMe*
