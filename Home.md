@@ -4,6 +4,8 @@ Welcome to the language-platform wiki! This wiki is the main source of documenta
 
 1. [About LinguaSphere](#LinguaSphere)
 2. [Contribute](#Contribute)
+3. [Installation](#Installation)
+4. [How to Use](#How to Use)
 
 ## LinguaSphere
 
@@ -22,9 +24,44 @@ We have 6 contributors in this repository. Our rules are simple:
 
 If you like to contribute to add new features, reporting a bug, share new ideas; please let us know via 
 
+## Installation)
+
+To clone and run this application, you'll need Git and Node.js (which comes with npm) installed on your computer. From your command line:
+
+- Clone this repository
+
+  - $ git clone <https://github.com/akbelcolak/language-platform>
+
+- Go into the repository
+
+  - $ cd language-platform
+
+- Install dependencies for backend
+
+  - $ npm install
+
+- Go into the client folder and Install dependencies for frontend
+
+  - $ cd client
+  - $ npm install
+
+- Create a file named *config* on the root folder
+
+  - $ cd language-partner
+  - $ touch jest.config.js
+
+- Create a file named .env on the root folder
+
+  - $ touch .env
+
+- Run the app
+  - $ npm start
+
+To see the basic file structure with all the necessary files and code in it for Continues Deployment you can visit this [Repo](https://github.com/HackYourFutureBelgium/organized-for-deployment) from *colevandersWands*.
+
 ## How to Use
 
-- After the installation open a new branch:
+- After the installation, open a new branch:
 
   - $ git checkout -b <branch name>
 
@@ -49,3 +86,8 @@ If you like to contribute to add new features, reporting a bug, share new ideas;
 * bootstrap 4
 * matrial-ui
 * ES6
+
+## Features
+
+* 
+* 
